@@ -1,16 +1,16 @@
 {
-    "version": "52905837101",
+    "version": "52956073229",
     "description": "🐇️玉兔毫：由 AutoHotkey 实现的 Rime 输入法引擎前端",
     "homepage": "https://github.com/rimeinn/rabbit",
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
             "url": "https://github.com/rimeinn/rabbit/releases/download/latest/rabbit-nightly-x64.zip",
-            "hash": "9449d5a27fd84942dc6180b300ecf8b3e49f815e077833e396f850a0d878d75e"
+            "hash": "c1d1ff7e85ceeccc3c6d7265c9ad96e5d44223d009fb0262bc6bffbbaaef8a52"
         },
         "32bit": {
             "url": "https://github.com/rimeinn/rabbit/releases/download/latest/rabbit-nightly-x86.zip",
-            "hash": "fbdca13cf47e5b176b18d88f16dbae14e2a673429492b5b325dae8dd79eea56f"
+            "hash": "e645d1275204d56891bba883646eb89160979b0d2dbabe8a1564f97fad72d07a"
         }
     },
     "pre_install": [
