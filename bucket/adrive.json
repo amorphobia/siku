@@ -3,7 +3,7 @@
     "description": "阿里云盘是一款速度快、不打扰、够安全、易于分享的网盘，由阿里巴巴集团出品",
     "homepage": "https://www.aliyundrive.com/",
     "license": "Unknown",
-    "url": "https://cdn.aliyundrive.net/downloads/apps/desktop/update/6.9.3/win32/x64/aDrive-6.9.3.exe#/dl.7z",
+    "url": "https://cdn.aliyundrive.net/downloads/apps/desktop/update/6.9.3/win32/x64/aDrive-6.9.3.exe#/sourceforge.net.7z",
     "hash": "3ccbdfa920528bd0295c1197a84bcd552cc1cfe2bf2ad722ace7d5dd93bdb281",
     "shortcuts": [
         [
@@ -27,6 +27,6 @@
         "regex": "^(\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)$"
     },
     "autoupdate": {
-        "url": "https://cdn.aliyundrive.net/downloads/apps/desktop/update/$matchHead/win32/x64/aDrive-$matchHead.exe#/dl.7z"
+        "url": "https://cdn.aliyundrive.net/downloads/apps/desktop/update/$matchHead/win32/x64/aDrive-$matchHead.exe#/sourceforge.net.7z"
     }
 }
