@@ -1,10 +1,10 @@
 {
-    "version": "2.41.0",
+    "version": "2.42.0",
     "description": "The sleekest looking WEBUI for qBittorrent made with Vuejs!",
     "homepage": "https://github.com/VueTorrent/VueTorrent",
     "license": "GPL-3.0-or-later",
-    "url": "https://github.com/VueTorrent/VueTorrent/releases/download/v2.41.0/vuetorrent.zip",
-    "hash": "64ddd8d8fcce502abcfe1449749725a80990fc33fafdc1faac64524b60e5ab75",
+    "url": "https://github.com/VueTorrent/VueTorrent/releases/download/v2.42.0/vuetorrent.zip",
+    "hash": "2d6a820011d17a04278405ea47faba3900035eaddff63f6e428f5540014bc38d",
     "extract_dir": "vuetorrent",
     "checkver": "github",
     "autoupdate": {
