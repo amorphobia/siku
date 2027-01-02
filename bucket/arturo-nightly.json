@@ -1,12 +1,12 @@
 {
-    "version": "2027-01-01",
+    "version": "2027-01-02",
     "description": "Simple, expressive & portable programming language for efficient scripting",
     "homepage": "https://arturo-lang.io/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/arturo-lang/nightly/releases/download/2027-01-01/arturo-nightly.20270101-windows-amd64.zip",
-            "hash": "5ae3d7d3ead1b0c83ae1d483ae7449e6dc007a1dd6cbd1a3cb8603d1b5c06dab"
+            "url": "https://github.com/arturo-lang/nightly/releases/download/2027-01-02/arturo-nightly.20270102-windows-amd64.zip",
+            "hash": "65eec8dbae9b2b1a3305d25b3da92dc21f7d83897075d348716181f419e2685f"
         }
     },
     "bin": "arturo.exe",
